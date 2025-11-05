@@ -20,7 +20,9 @@ User uploads are disabled in this site. To run your own and try it out:
 ---
 
 <Layout title="Blobs">
-    <h1 class="mb-10">Blobs x Blobs</h1>
-    <Markdown content={explainer} class="mb-12" />
-    <ShapeEditor client:load />
+    <div class="max-w-4xl">
+        <h1 class="mb-8 sm:mb-12">Blobs x Blobs</h1>
+        <Markdown content={explainer} class="mb-10 sm:mb-16" />
+        <ShapeEditor client:load />
+    </div>
 </Layout>
